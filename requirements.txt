@@ -1,0 +1,40 @@
+# ============================================================
+# AI Tutor — Pinned, compatible requirements
+# Python 3.10 / 3.11 recommended
+# ============================================================
+
+# ── LangChain stack ─────────────────────────────────────────
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.38
+langchain-huggingface==0.0.3
+
+# ── Vector DB ───────────────────────────────────────────────
+faiss-cpu==1.8.0
+
+# ── Embeddings & LLM ────────────────────────────────────────
+transformers==4.44.2
+sentence-transformers==3.1.1
+torch==2.4.1
+tokenizers==0.19.1
+huggingface-hub==0.24.7
+safetensors==0.4.5
+
+# ── PDF processing ──────────────────────────────────────────
+pypdf==4.3.1
+
+# ── Frontend ────────────────────────────────────────────────
+streamlit==1.38.0
+streamlit-option-menu==0.3.13
+plotly==5.24.1
+
+# ── Data ────────────────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+
+# ── Utilities ───────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.9.1
+loguru==0.7.2
+tqdm==4.66.5
+aiofiles==24.1.0
